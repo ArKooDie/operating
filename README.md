@@ -7,6 +7,12 @@ for our Operating Systems course.
 The tool is **read-only**. It does not create, change or delete user
 accounts, groups or files.
 
+## Group members
+
+- Munkhbold Bilguun
+- Bayartsogt Khuslen
+- Mashbat Temuulen
+
 ## Features
 
 - Current username and computer hostname
