@@ -95,6 +95,9 @@ main_menu() {
             exit 0
         fi
 
+        # just Enter: show the menu again
+        [ -z "$choice" ] && continue
+
         case "$choice" in
             1) show_user_host ;;
             2) show_os_info ;;
